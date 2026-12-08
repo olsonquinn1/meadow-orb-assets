@@ -1,0 +1,14 @@
+{
+  "id": "base",
+  "name": "Temperate continent",
+  "params": {
+    "continents": 1,
+    "islands": 0,
+    "seaLevel": 0,
+    "relief": 1,
+    "humidity": 0.5,
+    "temperature": 0.5,
+    "wind": 1,
+    "current": 1
+  }
+}
