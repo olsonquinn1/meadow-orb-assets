@@ -1,0 +1,11 @@
+{
+  "id": "split-earth",
+  "name": "Split Earth",
+  "extends": "base",
+  "params": {
+    "continents": 2,
+    "islands": 2,
+    "seaLevel": 1,
+    "relief": 1.2
+  }
+}
