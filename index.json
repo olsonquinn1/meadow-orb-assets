@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "base",
+      "type": "world",
+      "path": "worlds/base.json"
+    },
+    {
+      "id": "split-earth",
+      "type": "world",
+      "path": "worlds/split-earth.json"
+    },
+    {
+      "id": "drowned-marches",
+      "type": "world",
+      "path": "worlds/drowned-marches.json"
+    },
+    {
+      "id": "rainshadow-necklace",
+      "type": "world",
+      "path": "worlds/rainshadow-necklace.json"
+    }
+  ]
+}
