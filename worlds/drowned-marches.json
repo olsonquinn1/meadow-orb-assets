@@ -1,0 +1,12 @@
+{
+  "id": "drowned-marches",
+  "name": "Drowned Marches",
+  "extends": "base",
+  "params": {
+    "islands": 10,
+    "seaLevel": 4,
+    "relief": 0.75,
+    "humidity": 0.79,
+    "current": 0.7
+  }
+}
